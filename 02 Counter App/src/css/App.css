@@ -1,0 +1,61 @@
+.main {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 80px;
+}
+
+.counter-container {
+  width: 100%;
+  max-width: 500px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  padding: 40px;
+  text-align: center;
+}
+
+.counter-heading {
+  font-size: 38px;
+  text-transform: uppercase;
+  color: #2b2b2b;
+}
+
+.counter-heading svg {
+  color: orange;
+}
+
+.counter-value {
+  font-size: 60px;
+  margin-block: 16px;
+  font-weight: bolder;
+  color: rgb(70, 70, 241);
+}
+
+.counter-actions {
+  display: flex;
+  gap: 18px;
+}
+
+.counter-actions button {
+  padding: 12px 26px;
+  flex-grow: 1;
+  background-color: rgb(253, 179, 41);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.counter-actions button:active {
+  scale: 0.97;
+}
+
+.counter-actions button:first-child {
+  background-color: rgb(85, 202, 85);
+}
+
+.counter-actions button:last-child {
+  background-color: rgb(246, 58, 58);
+}
