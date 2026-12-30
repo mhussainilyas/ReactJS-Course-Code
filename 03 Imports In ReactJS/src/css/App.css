@@ -1,0 +1,12 @@
+.card {
+  margin: 30px;
+  padding: 40px;
+  border-radius: 30px;
+  font-family: arial, sans-serif;
+  background-color: lightseagreen;
+  color: white;
+}
+
+img {
+  width: 800px;
+}
